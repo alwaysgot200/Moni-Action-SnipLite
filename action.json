@@ -1,0 +1,56 @@
+{
+  "schema": "moni-action-v2",
+  "id": "419bd5ecc42a10daf77e42da144cb9b6",
+  "version": "1.0.0",
+  "display": { "key": "action.name" },
+  "type": "script",
+  "engine": { "name": "lua", "version": "5.4" },
+  "entry": "main.lua",
+  "setup": { "entry": "setup.lua", "label": { "key": "setup.label" } },
+  "ui": { "icon": "frame", "group": "general" },
+  "compat": {
+    "platforms": ["windows"],
+    "arch": ["x86_64"],
+    "host": ">=1.0.19 <2.0.0"
+  },
+  "applies_to": [],
+  "permissions": [
+    "process.spawn:sniplite",
+    "notify"
+  ],
+  "programs": [
+    {
+      "id": "sniplite",
+      "bundled": "bin/sniplite.exe",
+      "candidates": []
+    }
+  ],
+  "menus": [
+    { "id": "full", "label_key": "menu.full" },
+    { "id": "pin", "label_key": "menu.pin" },
+    { "id": "settings", "label_key": "menu.settings" },
+    { "id": "quit", "label_key": "menu.quit" }
+  ],
+  "settings": {
+    "pages": [
+      { "id": "general", "label_key": "settings.page.general" },
+      { "id": "about", "label_key": "settings.page.about", "type": "about" }
+    ]
+  },
+  "options": {
+    "wait_done": {
+      "type": "boolean",
+      "default": false,
+      "page": "general",
+      "label_key": "opt.wait_done",
+      "help_key": "opt.wait_done.help"
+    },
+    "notify_done": {
+      "type": "boolean",
+      "default": true,
+      "page": "general",
+      "label_key": "opt.notify_done",
+      "help_key": "opt.notify_done.help"
+    }
+  }
+}
