@@ -127,7 +127,7 @@ sniplite.exe help                           # 官方帮助
 
 ```bash
 python tools/pack.py                                   # 产出 ../<id>-<version>.zip
-$env:MONI_ACTION_KEY = "d:\work\Secrets\ci\moni-action-signing.pem"
+# 签名私钥自动从 d:\work\Secrets\ci\moni.env 的 MONI_ACTION_SIGNING_KEY_B64 读取
 node tools/moni_sign.mjs sign ../419bd5ecc42a10daf77e42da144cb9b6-1.0.0.zip
 node tools/moni_sign.mjs verify ../419bd5ecc42a10daf77e42da144cb9b6-1.0.0.zip moni-action-public.pem
 node --test tests/*.test.mjs                           # 清单与语言包一致性
