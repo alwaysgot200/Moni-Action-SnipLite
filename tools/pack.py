@@ -14,7 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 MANIFEST = json.loads((ROOT / "action.json").read_text(encoding="utf-8"))
 OUT = ROOT.parent / f"{MANIFEST['id']}-{MANIFEST['version']}.zip"
 
-INCLUDE = ["action.json", "main.lua", "setup.lua", "locales", "bin", "README.md", "LICENSE"]
+INCLUDE = ["action.json", "main.lua", "setup.lua", "locales", "bin", "icons", "README.md", "LICENSE"]
 SKIP_PARTS = {"__pycache__", ".git", "tests", "tools", "dist"}
 SKIP_SUFFIXES = (".sig", ".pyc", ".log")
 
