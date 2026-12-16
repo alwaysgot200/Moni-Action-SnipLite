@@ -1,7 +1,7 @@
 {
   "schema": "moni-action-v2",
   "id": "419bd5ecc42a10daf77e42da144cb9b6",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "display": { "key": "action.name" },
   "type": "script",
   "engine": { "name": "lua", "version": "5.4" },
